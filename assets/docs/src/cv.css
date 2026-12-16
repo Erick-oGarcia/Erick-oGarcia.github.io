@@ -12,7 +12,7 @@ body{
   margin:0;
   font-family:"Segoe UI",Calibri,Arial,Helvetica,sans-serif;
   font-size:9.2pt;
-  line-height:1.34;
+  line-height:1.28;
   color:var(--body);
   -webkit-print-color-adjust:exact;
   print-color-adjust:exact;
@@ -76,3 +76,8 @@ h2, .job-title, .badge, .company, .context, .dates,
 }
 /* Contato: nao quebrar URLs no meio */
 .contact a, .contact .nb{ white-space:nowrap; }
+
+/* Cabecalho de cargo (titulo, empresa, contexto) nunca separado das datas e do primeiro bullet */
+.job > div:first-child, .job > .company, .job > .context, .job > .dates{ break-after:avoid; page-break-after:avoid; }
+.job > div:first-child{ break-inside:avoid; }
+.job > .company{ break-before:avoid; page-break-before:avoid; }
