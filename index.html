@@ -119,7 +119,7 @@
                 <li class="p-8 bg-white rounded-lg border border-slate-200">
                     <i class="fas fa-clock text-2xl text-teal-700 mb-4"></i>
                     <h4 class="serif text-2xl font-bold mb-2 text-slate-900" data-i18n="impact.efficiency.title">Efficiency</h4>
-                    <p class="text-slate-500 text-sm leading-relaxed" data-i18n="impact.efficiency.desc">Reduced regression testing from 3 days to 15 minutes (95% time reduction).</p>
+                    <p class="text-slate-500 text-sm leading-relaxed" data-i18n="impact.efficiency.desc">Regression testing reduced from ~3 days to ~15 minutes per release.</p>
                 </li>
                 <li class="p-8 bg-white rounded-lg border border-slate-200">
                     <i class="fas fa-database text-2xl text-teal-700 mb-4"></i>
@@ -371,7 +371,7 @@
                             <a href="https://caronapass.com.br/" target="_blank" rel="noopener noreferrer" aria-label="Visit the live product" data-i18n-label="projects.cp.site" class="hover:text-teal-700 transition-colors" title="Visit the live product"><i class="fas fa-globe"></i></a>
                         </div>
                     </div>
-                    <p class="text-slate-600 mb-4 text-sm leading-relaxed" data-i18n="projects.cp.desc">A ride-sharing app for university students commuting between towns in the interior of São Paulo. I design, build and ship it solo; it has been in production since January 2026, on the App Store and Google Play, and carries 102 SQL test files, 27 API suites and 59 unit tests in CI (lint → Jest → PostgreSQL → API smoke). It is where I practice quality engineering without a safety net: I set the test strategy, the release gates and the coverage criteria, and I am the one paged when they miss something.</p>
+                    <p class="text-slate-600 mb-4 text-sm leading-relaxed" data-i18n="projects.cp.desc">A ride-sharing app for university students commuting between towns in the interior of São Paulo. I designed, built and shipped it solo; it is live on the App Store and Google Play, and carries 102 SQL test files, 27 API suites and 59 unit tests in CI (lint → Jest → PostgreSQL → API smoke). I set the test strategy, the release gates and the coverage criteria.</p>
 
                     <p class="text-slate-600 mb-5 text-sm leading-relaxed" data-i18n="projects.cp.finding">Applying ISTQB CTFL test design techniques, mapping the system's states against the running code surfaced 82 edge cases, including three race conditions where a scheduled job could slip between a read and a write.</p>
 
@@ -420,7 +420,7 @@
                     <div class="mb-5 p-4 bg-slate-50 rounded-lg border border-slate-200">
                         <h5 class="text-slate-900 font-semibold mb-2 text-sm" data-i18n="projects.tqh.features">Key Features:</h5>
                         <ul class="text-slate-600 text-xs space-y-1 list-disc list-outside ml-4">
-                            <li data-i18n="projects.tqh.f1">Database checks as a source of truth independent from the application, which caught an API returning 200 for products already deleted from the database</li>
+                            <li data-i18n="projects.tqh.f1">Database checks as a source of truth independent from the application: I found the API returning HTTP 200 with cached products that no longer existed in the database, and wrote a check that detects it</li>
                             <li data-i18n="projects.tqh.f2">Every check is shown failing before it is trusted, with the detection proof committed alongside the tests</li>
                             <li data-i18n="projects.tqh.f3">Self-calibrating k6 performance gate: the budget is derived from the same machine in the same run, so it holds on a laptop and on a CI runner</li>
                             <li data-i18n="projects.tqh.f4">Consumer-driven contract with Pact demanding only the five fields the client actually reads</li>

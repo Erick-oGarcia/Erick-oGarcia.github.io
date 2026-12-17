@@ -76,9 +76,9 @@
   <div class="project-links"><a href="https://github.com/Erick-oGarcia/toolshop-quality-harness">github.com/Erick-oGarcia/toolshop-quality-harness</a></div>
   <p>Harness de qualidade full-stack para um e-commerce real (Toolshop), self-hosted com Docker Compose: UI, API e banco na mesma suíte Playwright/TypeScript, com CI no GitHub Actions. Toda checagem foi demonstrada falhando antes de ser confiada (docs/detection-proof.md).</p>
   <ul>
-    <li>Os testes leem o banco como fonte de verdade independente da aplicação — a checagem expôs a API devolvendo HTTP 200 para produtos já removidos do banco, falha que nem teste de UI nem de API pegaria.</li>
+    <li>Os testes leem o banco como fonte de verdade independente da aplicação: encontrei a API devolvendo HTTP 200 com produtos em cache que não existiam mais no banco e escrevi uma checagem que detecta isso.</li>
     <li>Gate de performance em k6 com orçamento auto-calibrado na própria máquina do run (p95 de 126 ms no laptop vs 54 ms no runner do GitHub), em vez de limite fixo em milissegundos.</li>
-    <li>Contrato consumer-driven com Pact: o cliente lê 5 campos de um payload de 12 e o contrato exige apenas esses 5, mantendo o provedor livre para evoluir o resto.</li>
+    <li>Contrato consumer-driven com Pact: o contrato exige apenas os 5 campos que o cliente lê, então o provedor pode mudar todo o resto.</li>
   </ul>
   <div class="tech"><b>Stack:</b> <span>Playwright | TypeScript | Docker Compose | k6 | Pact | MySQL | Oracle | GitHub Actions | Node.js | ESLint/Prettier</span></div>
 </div>

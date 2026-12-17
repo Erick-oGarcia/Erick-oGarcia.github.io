@@ -74,7 +74,7 @@
 <div class="project">
   <div class="project-name">Caronapass (solo product, in production)</div>
   <div class="project-links"><a href="https://caronapass.com.br">caronapass.com.br</a><span class="sep">•</span><a href="https://apps.apple.com/br/app/caronapass/id6772529096">App Store</a><span class="sep">•</span><a href="https://play.google.com/store/apps/details?id=com.caronapass.app">Google Play</a></div>
-  <p>A ride-sharing app for university students in the interior of São Paulo, which I design, build and ship solo. In production since January 2026 with 102 SQL test files, 27 API suites and 59 unit tests running in GitHub Actions CI (lint, Jest, PostgreSQL and API smoke stages). Quality is owned end to end: a documented six-level test pyramid with written release gates, requirements traceability from business rule to test across 34 scenario documents, and coverage matrices that declare which cases are deliberately left uncovered.</p>
+  <p>A ride-sharing app for university students in the interior of São Paulo, which I designed, built and shipped solo. Live on the App Store and Google Play, with 102 SQL test files, 27 API suites and 59 unit tests running in GitHub Actions CI (lint, Jest, PostgreSQL and API smoke stages). Quality is owned end to end: a documented six-level test pyramid with written release gates, requirements traceability from business rule to test across 34 scenario documents, and coverage matrices that declare which cases are deliberately left uncovered.</p>
   <ul>
     <li>Applying ISTQB CTFL test design techniques, mapping the system's states against the running code surfaced 82 edge cases, including three race conditions where a scheduled job could slip between a read and a write.</li>
     <li>Adversarial testing of the PII filter: zero-width characters and spaced digits used to smuggle phone numbers and e-mails past the block, with cross-layer parity asserting that the client filter and the database trigger reach the same verdict.</li>
@@ -88,9 +88,9 @@
   <div class="project-links"><a href="https://github.com/Erick-oGarcia/toolshop-quality-harness">github.com/Erick-oGarcia/toolshop-quality-harness</a></div>
   <p>A full-stack quality harness for a real e-commerce demo app (Toolshop), self-hosted with Docker Compose: UI, API and database checks live in the same Playwright/TypeScript suite, running in GitHub Actions CI. Every check was shown failing before being trusted (docs/detection-proof.md).</p>
   <ul>
-    <li>Tests read the database as a source of truth independent from the application — the check caught the API returning HTTP 200 for products already deleted from the database, a defect neither a UI nor an API test would catch.</li>
+    <li>Tests read the database as a source of truth independent from the application: I found the API returning HTTP 200 with cached products that no longer existed in the database, and wrote a check that detects it.</li>
     <li>k6 performance gate with a budget auto-calibrated from the same machine in the same run (p95 of 126 ms on the laptop vs 53 ms on the GitHub runner), instead of a fixed millisecond threshold.</li>
-    <li>Consumer-driven contract with Pact: the client reads 5 fields out of a 12-field payload and the contract demands only those 5, leaving the provider free to evolve everything else.</li>
+    <li>Consumer-driven contract with Pact: the contract demands only the 5 fields the client reads, so the provider can change everything else.</li>
   </ul>
   <div class="tech"><b>Stack:</b> <span>Playwright | TypeScript | Docker Compose | k6 | Pact | MySQL | Oracle | GitHub Actions | Node.js | ESLint/Prettier</span></div>
 </div>
