@@ -132,7 +132,7 @@
             'certs.jmeter': 'Performance Testing',
 
             'edu.title': 'Education',
-            'edu.degree': 'Bachelor\'s Degree in Information Systems',
+            'edu.degree': 'Systems Analysis and Development',
             'edu.school': 'FATEC Franca – College of Technology "Dr. Thomaz Novelino"',
 
             'languages.title': 'Languages',
@@ -274,7 +274,7 @@
             'certs.jmeter': 'Testes de Performance',
 
             'edu.title': 'Formação Acadêmica',
-            'edu.degree': 'Bacharelado em Sistemas de Informação',
+            'edu.degree': 'Análise e Desenvolvimento de Sistemas',
             'edu.school': 'FATEC Franca – Faculdade de Tecnologia "Dr. Thomaz Novelino"',
 
             'languages.title': 'Idiomas',
