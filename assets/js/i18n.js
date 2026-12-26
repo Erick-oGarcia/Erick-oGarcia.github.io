@@ -25,7 +25,7 @@
             'hero.title': 'Hi, I\'m <span class="text-teal-700">Erick Garcia</span>',
             'hero.role': 'QA Automation Engineer (SDET)',
             'hero.available': 'Available for Remote Work',
-            'hero.intro': 'I work at <span class="text-teal-600 font-semibold">TOTVS</span> on an ERP (Consinco product line), where I started the team\'s web and API test automation from scratch.',
+            'hero.intro': 'ISTQB-certified, with 5+ years of experience in web, API, desktop, and database testing. At <span class="text-teal-700 font-semibold">TOTVS</span>, I started the team\'s web and API test automation from scratch for a retail ERP (Consinco product line). Beyond writing code, I take ownership of quality across the team.',
             'hero.downloadCv': 'Download CV',
 
             'impact.title': 'Key Impact &amp; Results',
@@ -172,7 +172,7 @@
 
             'hero.title': 'Olá, eu sou <span class="text-teal-700">Erick Garcia</span>',
             'hero.role': 'Engenheiro de Automação de Testes (SDET)',
-            'hero.intro': 'Trabalho na <span class="text-teal-700 font-semibold">TOTVS</span> em um ERP (linha Consinco), onde comecei do zero a automação de testes web e de API do time.',
+            'hero.intro': 'Certificação ISTQB e mais de 5 anos de experiência em testes web, de API, desktop e de banco de dados. Na <span class="text-teal-700 font-semibold">TOTVS</span>, comecei do zero a automação de testes web e de API do time, em um ERP de varejo (linha Consinco). Também planejo o que o time vai automatizar, reviso os testes dos colegas e faço a triagem quando o CI falha.',
             'hero.downloadCv': 'Baixar CV',
 
             'impact.title': 'Impacto &amp; Resultados',
